@@ -4,6 +4,8 @@ A responsive, dark-mode landing page built with **HTML and SCSS** — a hand-cod
 
 ## ✨ Features
 
+<p align="center"><img src="img1.webp" alt="Landing page preview (desktop)" width="680" /></p>
+
 - **Responsive design** — fluid layout with breakpoints at `800px` and `500px`
 - **SCSS architecture** — design tokens as variables (`$bg`, `$text`, `$card-bg`) for consistent theming
 - **Full page flow** — hero, stats, philosophy, vision, team, CTA, and contact sections
